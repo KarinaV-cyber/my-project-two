@@ -1,6 +1,49 @@
+body{
+    background: linear-gradient(179.4deg, rgb(253, 240, 233) 2.2%, rgb(255, 194, 203) 96.2%);
+}
+
+
 h1 {
     text-align: center;
     color: violet;
     font-size: 48px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.center-form{
+    text-align: center;
+
+}
+.center-form input
+ {
+    display: inline-block;
+    margin: 5px auto;
+}
+img:hover{
+    transform: scale(2) ;
+   
+}
+.email{
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid rgb(242, 76, 248);
+}
+.my-image{
+border-radius: 30px;
+display: block;
+margin: 0 auto;
+border: 3px solid palevioletred;
+width: 350px;
+
+}
+.button{
+background-color: hotpink;
+font-size: 15px;
+padding: 10px;
+width: 80px;
+border-radius: 25px;
+
+}
+.button:hover{
+   background-color: #430f58;
+   color: seashell;
 }
